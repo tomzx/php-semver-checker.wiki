@@ -4,7 +4,7 @@ Functions
 
 Level | Rule
 ------|-------
-MAJOR | Function removed 3087dadb07af61334aeb2d0be3da5ce643a2231e
+MAJOR | Function removed
 MAJOR | Function parameter mismatch
 MINOR | Function added
 PATCH | Function implementation changed
