@@ -1,6 +1,6 @@
 **Note** In *italic* are the rules that are not implemented yet. Feel free to submit a PR if you implement any of them.
 
-Functions
+# Functions
 
 Level | Rule
 ------|-------
@@ -9,7 +9,7 @@ MAJOR | Function parameter mismatch
 MINOR | Function added
 PATCH | Function implementation changed
 
-Classes
+# Classes
 
 Level | Rule
 ------|-------
@@ -41,7 +41,7 @@ PATCH | *Class private method removed*
 PATCH | *Final class protected method added*
 PATCH | *Class private method parameter mismatch*
 
-Interface
+# Interface
 
 Level | Rule
 ------|-------
